@@ -8,16 +8,16 @@
 #include <string.h>
 
 typedef struct {
-  bool i;             // ignore case
-  bool v;             // invert match
-  bool c;             // count matches
-  bool l;             // list matching files
-  bool n;             // show line numbers
-  bool h;             // no filename prefix
-  bool s;             // suppress errors
-  bool f;             // patterns from file
-  bool o;             // show only match
-  char pattern[256];  // строка-шаблон
+  bool i;
+  bool v;
+  bool c;
+  bool l;
+  bool n;
+  bool h;
+  bool s;
+  bool f;
+  bool o;
+  char pattern[256];
 } grep_flags;
 
 void parse_grep_flags(int argc, char *argv[], grep_flags *flags,
