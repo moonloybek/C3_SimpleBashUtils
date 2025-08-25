@@ -1,0 +1,9 @@
+hello world
+This Is a test file
+cat and grep are useful tools
+Linux is powerful
+
+
+goood	game
+
+Hello again
