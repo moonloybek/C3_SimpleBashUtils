@@ -7,11 +7,11 @@
 #include <string.h>
 
 typedef struct {
-  bool b;  
-  bool e; 
-  bool n; 
-  bool s; 
-  bool t; 
+  bool b;
+  bool e;
+  bool n;
+  bool s;
+  bool t;
 } cat_flags;
 
 // Парсинг аргументов командной строки
